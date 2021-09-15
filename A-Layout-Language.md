@@ -53,7 +53,7 @@ On the [[previous page|Approaches to Layout]], we mentioned we might adjust the 
 
 ![](https://github.com/matt0xFF/uiwiki/blob/main/images/menu_screenshot3.png)
 
-Notice how the menu goes to the left instead of the right.  Let's try writing a menu-bar-layout function that incorporates this dynamically:
+Notice how the menu goes to the left instead of the right.  Let's try writing a menu-bar-layout function that incorporates this dynamically.  It will call each pass of the above `menu` function with `menu.size` and `menu.draw`:
 
 ```
 view-func menuBar size(menus,screenW,screenH)->(), draw(x,y) {
@@ -62,12 +62,12 @@ view-func menuBar size(menus,screenW,screenH)->(), draw(x,y) {
         let-size titleRight = x + m.title.size()
         // (code to draw the bar itself with the menu titles would go here)
         if m.open {
-            let-size menuWidth, menuHeight = m.size(m.items)
+            let-size menuWidth, menuHeight = menu.size(m.items)
             let-size menuLeft = x
             if menuLeft+menuWidth > screenW {
                 menuLeft = titleRight-menuWidth
             }
-            m.draw(menuLeft, y+barHeight)
+            menu.draw(menuLeft, y+barHeight)
         }
         x = titleRight
     }
