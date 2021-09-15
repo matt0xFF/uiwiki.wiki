@@ -41,7 +41,7 @@ view-func menu size(menuItems)->(w,h) draw(x,y) {
     }
 }
 ```
-First, a note on the syntax.  This function has two signatures, one for the inputs and outputs for the size pass `size()->(menuItems,w,h)` and one for the inputs of the draw pass `draw(x,y)` (arguments for both can just go in **size** pass, since those will also be available in the **draw** pass).  In this case, there are multiple, named return values, like Go (having named return values is particularly useful here, since they may be used in the next pass).
+First, a note on the syntax.  This function has two signatures, one for the inputs and outputs for the size pass `size()->(menuItems,w,h)` and one for the inputs of the draw pass `draw(x,y)` (arguments for both can just go in the **size** pass, since those will also be available in the **draw** pass).  In this case, there are multiple, named return values, like Go (having named return values is particularly useful here, since they may be used in the next pass).
 
 There are two ways to declare a variable, `let-size` and `let-draw`.  `let-draw` variables are only available in the draw pass, while `let-size` ones are available in both.  These keywords might be abbreviated in a real system.
 
