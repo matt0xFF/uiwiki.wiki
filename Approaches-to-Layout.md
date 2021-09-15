@@ -115,3 +115,5 @@ This would be trivial to do in the immediate-mode paradigm - just add a conditio
 ### Alternative approach
 
 Is there any alternative way we could write this code?  Even the immediate-mode has some repetition (could we have only one `for` loop?), and the widget code is even more verbose.  In a language we could modify to suit our needs, like Scheme/Lisp/Clojure, maybe we could change it to do layout tasks better.  Ideally we would have the state minimization and even shorter code than the immediate mode approach, while maintaining the composability and layout power of the two-pass, widget based approach.
+
+Next: [[A Layout Language]]
