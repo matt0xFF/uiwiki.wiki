@@ -99,9 +99,10 @@ We made MenuItemWidget be a nested class with access to the superclass variables
 Also in this solution it's not clear which widget should be responsible for the padding, I went with each MenuItem having 1/2 of the vertical pad, with another 1/2 for the menu itself (to get a complete pad on the top and bottom).  This wasn't an issue with the immediate-mode approach.
 
 ### XML-based:
-(todo, is this even applicable for custom widgets?)
+XML is ordinarily used for combining existing widgets, not fully-custom widgets.
+
 ### Declarative-based
-(todo)
+Here's an [example](https://github.com/android/compose-samples/blob/73d7f25815e6936e0e815ce975905a6f10744c36/Jetsnack/app/src/main/java/com/example/jetsnack/ui/components/Grid.kt) of a custom layout in Jetpack Compose.  I won't replicate it in the pseudo-language, but it uses lambda functions and is more concise than the object-oriented example (probably because it can take advantage of scope better with the nested lambda).
 
 ### Requirements Change
 To simulate another real-world task, what if we want to now implement the Mac menu-search system, pictured here:
